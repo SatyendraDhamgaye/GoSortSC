@@ -16,11 +16,11 @@ Two endpoints are implemented: `/process-single` for sequential processing and `
 
 The server accepts a JSON file named payload.json with the structure: 
 
-{ 
+	{ 
 
     		"to_sort": [[3, 2, 1], [6, 5, 4], [9, 8, 7]] 
 
-} 
+	} 
 
   Each element in the `to_sort` array is a sub-array that needs to be sorted. 
 
@@ -38,7 +38,7 @@ For the `/process-concurrent `endpoint, arrays are sorted concurrently using Go'
 
 Both endpoints return a JSON response with the structure: 
 
-resp := SortResponse{ 
+	resp := SortResponse{ 
 
         		SortedArrays: sortedArrays, 
 
