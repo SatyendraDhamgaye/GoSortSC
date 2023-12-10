@@ -71,10 +71,19 @@ The source code repository link and the Docker Hub link are submitted for evalua
 ##  Access:
 
 ###### curl for '/process-single' endpoint:
-curl -X POST -H "Content-Type: application/json" -d @payload.json http://localhost:8000/process-single
+	curl -X POST -H "Content-Type: application/json" -d @payload.json http://localhost:8000/process-single
 
 ###### curl for '/process-concurrent' endpoint:
-curl -X POST -H "Content-Type: application/json" -d @payload.json http://localhost:8000/process-concurrent
+	curl -X POST -H "Content-Type: application/json" -d @payload.json http://localhost:8000/process-concurrent
 
 ##  Input and Output:
-![INPUT](ScreenShots/input.png)
+###### Input:
+	{
+    "to_sort": [[3, 2, 1], [6, 5, 4], [9, 8, 7]]
+	}
+
+###### output:
+- process-single:
+		{"sorted_arrays":[[1,2,3],[4,5,6],[7,8,9]],"time_ns":1800}
+- /process-concurrent:
+		{"sorted_arrays":[[7,8,9],[1,2,3],[4,5,6]],"time_ns":64300}
