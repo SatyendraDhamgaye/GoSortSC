@@ -85,5 +85,5 @@ The source code repository link and the Docker Hub link are submitted for evalua
 ###### output:
 - process-single:
 		{"sorted_arrays":[[1,2,3],[4,5,6],[7,8,9]],"time_ns":1800}
-- /process-concurrent:
+- process-concurrent:
 		{"sorted_arrays":[[7,8,9],[1,2,3],[4,5,6]],"time_ns":64300}
