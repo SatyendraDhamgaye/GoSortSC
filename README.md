@@ -77,3 +77,4 @@ curl -X POST -H "Content-Type: application/json" -d @payload.json http://localho
 curl -X POST -H "Content-Type: application/json" -d @payload.json http://localhost:8000/process-concurrent
 
 ##  Input and Output:
+![INPUT](GoSortSC/ScreenShots/input.png)
